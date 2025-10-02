@@ -27,6 +27,6 @@ At **Melty**, we respect your privacy. This policy explains how your information
 
 ## Contact Us
 If you have any questions or concerns about this policy, please contact us at:  
-📧 [your email here]  
+📧 franciscoh@mestizo.com.mx
 
 ---
